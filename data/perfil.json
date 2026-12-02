@@ -6,7 +6,7 @@
     "Crio dashboards, aplicativos e automações para transformar dados em informação clara e apoiar decisões.",
     "Aqui reúno as soluções que desenvolvi e artigos sobre o que aprendo no caminho."
   ],
-  "foto": "",
+  "foto": "foto.jpeg",
   "fatos": [
     { "titulo": "Foco", "texto": "Análise de dados e automação" },
     { "titulo": "Ferramentas", "texto": "Power BI, Power Automate, Excel, HTML" },
