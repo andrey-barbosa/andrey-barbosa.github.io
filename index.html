@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Andrey Barbosa · Dados &amp; Automação</title>
+<meta name="description" content="Soluções em dados e automação e artigos de Andrey Barbosa.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-4 -4 68 68'%3E%3Crect x='-4' y='-4' width='68' height='68' fill='%233E2C20'/%3E%3Cg fill='none' stroke='white' stroke-width='3' stroke-linecap='round'%3E%3Cpath d='M0 0V60H59'/%3E%3Ccircle cx='10' cy='49' r='4'/%3E%3Ccircle cx='16' cy='36' r='4'/%3E%3Ccircle cx='26' cy='45' r='4'/%3E%3Ccircle cx='24' cy='23' r='4'/%3E%3Ccircle cx='35' cy='33' r='4'/%3E%3Ccircle cx='37' cy='13' r='4'/%3E%3Ccircle cx='45' cy='41' r='4'/%3E%3Ccircle cx='48' cy='23' r='4'/%3E%3Ccircle cx='53' cy='8' r='4'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/app.js" defer></script>
+</head>
+<body>
+
+<header id="topo"></header>
+
+<main>
+  <div class="wrap">
+
+    <!-- 1. APRESENTAÇÃO — o texto vem de data/perfil.json -->
+    <section id="apresentacao">
+      <div class="hero">
+        <div>
+          <div class="kicker" id="perfil-kicker"></div>
+          <h1 id="perfil-titulo"></h1>
+          <div id="perfil-texto"></div>
+          <div class="btns">
+            <a class="btn primario" href="#solucoes">Ver soluções</a>
+            <a class="btn secundario" href="#artigos">Ler artigos</a>
+          </div>
+        </div>
+        <div class="foto" id="perfil-foto"></div>
+      </div>
+      <div class="fatos" id="perfil-fatos"></div>
+    </section>
+
+    <!-- 2. SOLUÇÕES — os cartões vêm de data/solucoes.json -->
+    <section id="solucoes">
+      <div class="kicker">Portfólio</div>
+      <h2>Soluções desenvolvidas</h2>
+      <p class="lead">Dashboards, apps e automações criados para resolver problemas reais. Filtre pela hashtag da ferramenta.</p>
+      <div class="filtro" id="filtro-solucoes"></div>
+      <div class="grid" id="lista-solucoes"></div>
+    </section>
+
+    <!-- 3. ARTIGOS — a lista vem de data/artigos.json -->
+    <section id="artigos">
+      <div class="kicker">Escritos</div>
+      <h2>Artigos</h2>
+      <p class="lead">Notas sobre dados, automação e o que tenho aprendido ao construir soluções.</p>
+      <div class="filtro" id="filtro-artigos"></div>
+      <ul class="lista" id="lista-artigos"></ul>
+    </section>
+
+  </div>
+</main>
+
+<footer id="rodape"></footer>
+
+</body>
+</html>

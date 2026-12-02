@@ -1,0 +1,29 @@
+[
+  {
+    "id": "dashboards-em-html",
+    "titulo": "Dashboards em HTML: por que comecei",
+    "data": "2026-11-29",
+    "resumo": "Como criar painéis próprios, leves e fáceis de publicar, sem depender de ferramentas pagas.",
+    "tags": ["Dashboards", "HTML"],
+    "minutos": 5,
+    "exemplo": true
+  },
+  {
+    "id": "lendo-indicadores",
+    "titulo": "Como ler indicadores sem se perder nos números",
+    "data": "2026-11-15",
+    "resumo": "O que observar primeiro, como comparar o planejado com o realizado e quais erros evitar.",
+    "tags": ["Power BI", "Indicadores"],
+    "minutos": 7,
+    "exemplo": true
+  },
+  {
+    "id": "automacao-de-relatorios",
+    "titulo": "Três relatórios que você pode automatizar hoje",
+    "data": "2026-11-01",
+    "resumo": "Um roteiro prático para identificar tarefas repetitivas e transformá-las em rotinas automáticas.",
+    "tags": ["Power Automate", "Excel"],
+    "minutos": 4,
+    "exemplo": true
+  }
+]

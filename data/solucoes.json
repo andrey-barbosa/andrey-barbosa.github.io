@@ -1,0 +1,26 @@
+[
+  {
+    "titulo": "Painel de indicadores",
+    "tipo": "Dashboard",
+    "descricao": "Os indicadores principais reunidos em uma única tela, para decidir mais rápido.",
+    "tags": ["Power BI", "Excel", "Dashboards"],
+    "link": "",
+    "exemplo": true
+  },
+  {
+    "titulo": "App de controle de gastos",
+    "tipo": "App",
+    "descricao": "Aplicativo para registrar gastos e acompanhar o orçamento do mês.",
+    "tags": ["HTML", "JavaScript"],
+    "link": "",
+    "exemplo": true
+  },
+  {
+    "titulo": "Relatório semanal automático",
+    "tipo": "Automação",
+    "descricao": "Rotina que consolida os dados da semana e envia o relatório sem trabalho manual.",
+    "tags": ["Power Automate", "Excel"],
+    "link": "",
+    "exemplo": true
+  }
+]

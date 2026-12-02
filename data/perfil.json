@@ -1,0 +1,19 @@
+{
+  "nome": "Andrey Barbosa",
+  "assinatura": "Dados & Automação",
+  "titulo": "Dados que viram decisão",
+  "paragrafos": [
+    "Crio dashboards, aplicativos e automações para transformar dados em informação clara e apoiar decisões.",
+    "Aqui reúno as soluções que desenvolvi e artigos sobre o que aprendo no caminho."
+  ],
+  "foto": "",
+  "fatos": [
+    { "titulo": "Foco", "texto": "Análise de dados e automação" },
+    { "titulo": "Ferramentas", "texto": "Power BI, Power Automate, Excel, HTML" },
+    { "titulo": "Entregas", "texto": "Dashboards, apps e automações" }
+  ],
+  "links": [
+    { "rotulo": "LinkedIn", "url": "https://www.linkedin.com/in/andreysbarbosa" },
+    { "rotulo": "GitHub", "url": "https://github.com/andrey-barbosa" }
+  ]
+}
